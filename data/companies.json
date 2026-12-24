@@ -1,0 +1,1791 @@
+[
+ {
+  "id": "ai21-labs",
+  "name": "AI21 Labs",
+  "url": "https://www.ai21.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "AI",
+   "LLM"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "akamai-israel",
+  "name": "Akamai Israel",
+  "url": "https://akamaicareers.inflightcloud.com/search?location=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Cloud",
+   "Cyber",
+   "Networking"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "algosec",
+  "name": "AlgoSec",
+  "url": "https://www.algosec.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "SaaS"
+  ],
+  "note": "Petah Tikva; software developer students"
+ },
+ {
+  "id": "alljobs-students",
+  "name": "AllJobs – students",
+  "url": "https://www.alljobs.co.il/SearchResultsGuest.aspx?page=1&position=1712",
+  "area": "Job board",
+  "size": "Job board",
+  "tags": [
+   "Job board",
+   "Hebrew"
+  ],
+  "note": "Hebrew board"
+ },
+ {
+  "id": "amazon-israel",
+  "name": "Amazon Israel",
+  "url": "https://www.amazon.jobs/en/search?country=ISR",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Big tech",
+   "Cloud",
+   "Software"
+  ],
+  "note": "Tel Aviv, Haifa; many student roles"
+ },
+ {
+  "id": "amdocs",
+  "name": "Amdocs",
+  "url": "https://jobs.amdocs.com/careers?location=Israel",
+  "area": "Sharon",
+  "size": "Big tech",
+  "tags": [
+   "Telecom",
+   "Software"
+  ],
+  "note": "Raanana; student and grad program"
+ },
+ {
+  "id": "apple-israel",
+  "name": "Apple Israel",
+  "url": "https://jobs.apple.com/en-il/search?location=israel-ISR",
+  "area": "Jerusalem",
+  "size": "Big tech",
+  "tags": [
+   "Hardware",
+   "Software",
+   "Embedded"
+  ],
+  "note": "Jerusalem, Herzliya, Haifa sites; student roles"
+ },
+ {
+  "id": "applied-materials-israel",
+  "name": "Applied Materials Israel",
+  "url": "https://careers.appliedmaterials.com/careers?location=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Semiconductors",
+   "Software",
+   "Computer vision"
+  ],
+  "note": "Rehovot; student roles"
+ },
+ {
+  "id": "aqua-security",
+  "name": "Aqua Security",
+  "url": "https://www.aquasec.com/about-us/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "Cloud"
+  ],
+  "note": "Ramat Gan"
+ },
+ {
+  "id": "arbe-robotics",
+  "name": "Arbe Robotics",
+  "url": "https://arberobotics.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Automotive",
+   "Radar"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "armis",
+  "name": "Armis",
+  "url": "https://www.armis.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "IoT"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "axonius",
+  "name": "Axonius",
+  "url": "https://www.axonius.com/company/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "booking-com-israel",
+  "name": "Booking.com Israel",
+  "url": "https://jobs.booking.com/booking/jobs?location=Tel%20Aviv",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Travel tech"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "briefcam",
+  "name": "BriefCam",
+  "url": "https://www.briefcam.com/company/careers/",
+  "area": "Jerusalem",
+  "size": "Scale-up",
+  "tags": [
+   "AI",
+   "Computer vision",
+   "Security"
+  ],
+  "note": "Modiin — 30 min drive"
+ },
+ {
+  "id": "bright-data",
+  "name": "Bright Data",
+  "url": "https://brightdata.com/careers",
+  "area": "Sharon",
+  "size": "Scale-up",
+  "tags": [
+   "Data",
+   "Web"
+  ],
+  "note": "Netanya"
+ },
+ {
+  "id": "broadcom-israel",
+  "name": "Broadcom Israel",
+  "url": "https://www.broadcom.com/company/careers",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Hardware",
+   "Software"
+  ],
+  "note": "Several sites"
+ },
+ {
+  "id": "built-in-jerusalem-tech-jobs",
+  "name": "Built In – Jerusalem tech jobs",
+  "url": "https://builtin.com/jobs/mena/israel/jerusalem",
+  "area": "Job board",
+  "size": "Job board",
+  "tags": [
+   "Job board",
+   "Jerusalem"
+  ],
+  "note": "English board, Jerusalem filter"
+ },
+ {
+  "id": "cato-networks",
+  "name": "Cato Networks",
+  "url": "https://www.catonetworks.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "Networking"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "cellebrite",
+  "name": "Cellebrite",
+  "url": "https://cellebrite.com/en/careers/",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Cyber",
+   "Forensics",
+   "Software"
+  ],
+  "note": "Petah Tikva"
+ },
+ {
+  "id": "ceva",
+  "name": "Ceva",
+  "url": "https://www.ceva-ip.com/careers/",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Hardware",
+   "Embedded",
+   "AI"
+  ],
+  "note": "Herzliya, Raanana"
+ },
+ {
+  "id": "check-point",
+  "name": "Check Point",
+  "url": "https://careers.checkpoint.com/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Cyber"
+  ],
+  "note": "Tel Aviv; student roles"
+ },
+ {
+  "id": "cisco-israel",
+  "name": "Cisco Israel",
+  "url": "https://jobs.cisco.com/jobs/SearchJobs/?21178=%5B169482%5D",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Networking",
+   "Cyber"
+  ],
+  "note": "Netanya, Tel Aviv"
+ },
+ {
+  "id": "claroty",
+  "name": "Claroty",
+  "url": "https://claroty.com/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "Industrial"
+  ],
+  "note": "Tel Aviv; student positions"
+ },
+ {
+  "id": "cloudinary",
+  "name": "Cloudinary",
+  "url": "https://cloudinary.com/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Media",
+   "Developer tools"
+  ],
+  "note": "Petah Tikva"
+ },
+ {
+  "id": "cognyte",
+  "name": "Cognyte",
+  "url": "https://www.cognyte.com/careers/",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Security",
+   "Data",
+   "AI"
+  ],
+  "note": "Herzliya"
+ },
+ {
+  "id": "comeet-job-search",
+  "name": "Comeet job search",
+  "url": "https://www.comeet.com/jobs/search",
+  "area": "Job board",
+  "size": "Job board",
+  "tags": [
+   "Job board"
+  ],
+  "note": "Many Israeli startups post here"
+ },
+ {
+  "id": "connecteam",
+  "name": "Connecteam",
+  "url": "https://connecteam.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "SaaS"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "coralogix",
+  "name": "Coralogix",
+  "url": "https://coralogix.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Observability",
+   "DevOps"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "crowdstrike-israel",
+  "name": "CrowdStrike Israel",
+  "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Cyber"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "cyberark",
+  "name": "CyberArk",
+  "url": "https://www.cyberark.com/careers/all-job-openings/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Cyber",
+   "Identity"
+  ],
+  "note": "Petah Tikva"
+ },
+ {
+  "id": "cyera",
+  "name": "Cyera",
+  "url": "https://www.cyera.io/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "Data"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "cymulate",
+  "name": "Cymulate",
+  "url": "https://cymulate.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber"
+  ],
+  "note": "Rishon LeZion"
+ },
+ {
+  "id": "decart",
+  "name": "Decart",
+  "url": "https://www.decart.ai/careers",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "dell-technologies-israel",
+  "name": "Dell Technologies Israel",
+  "url": "https://jobs.dell.com/en/location/israel-jobs/375/294640/2",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Storage",
+   "Software"
+  ],
+  "note": "Herzliya, Beer Sheva, Haifa"
+ },
+ {
+  "id": "drushim-student-positions",
+  "name": "Drushim – student positions",
+  "url": "https://www.drushim.co.il/jobs/subcat/9/?ssaen=1",
+  "area": "Job board",
+  "size": "Job board",
+  "tags": [
+   "Job board",
+   "Hebrew"
+  ],
+  "note": "Hebrew board"
+ },
+ {
+  "id": "ebay-israel",
+  "name": "eBay Israel",
+  "url": "https://jobs.ebayinc.com/us/en/search-results?keywords=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "E-commerce"
+  ],
+  "note": "Netanya, Tel Aviv"
+ },
+ {
+  "id": "elbit-systems-haifa",
+  "name": "Elbit Systems Haifa",
+  "url": "https://elbitsystemscareer.com/",
+  "area": "Haifa & North",
+  "size": "Corporate",
+  "tags": [
+   "Defense",
+   "Embedded"
+  ],
+  "note": "Same portal as Elbit — filter Haifa"
+ },
+ {
+  "id": "elbit-systems",
+  "name": "Elbit Systems",
+  "url": "https://elbitsystemscareer.com/",
+  "area": "Jerusalem",
+  "size": "Corporate",
+  "tags": [
+   "Defense",
+   "Embedded",
+   "Software"
+  ],
+  "note": "Modiin, Rehovot, Haifa, Netanya"
+ },
+ {
+  "id": "elementor",
+  "name": "Elementor",
+  "url": "https://elementor.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Web",
+   "SaaS"
+  ],
+  "note": "Ramat Gan"
+ },
+ {
+  "id": "etoro",
+  "name": "eToro",
+  "url": "https://www.etoro.com/about/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Fintech"
+  ],
+  "note": "Bnei Brak"
+ },
+ {
+  "id": "ex-libris-clarivate",
+  "name": "Ex Libris (Clarivate)",
+  "url": "https://careers.clarivate.com/",
+  "area": "Jerusalem",
+  "size": "Corporate",
+  "tags": [
+   "SaaS",
+   "Software"
+  ],
+  "note": "Jerusalem site"
+ },
+ {
+  "id": "fireblocks",
+  "name": "Fireblocks",
+  "url": "https://www.fireblocks.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Fintech",
+   "Crypto"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "fiverr",
+  "name": "Fiverr",
+  "url": "https://www.fiverr.com/jobs",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Marketplace",
+   "Web"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "foretellix",
+  "name": "Foretellix",
+  "url": "https://www.foretellix.com/careers/",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "Automotive",
+   "Simulation"
+  ],
+  "note": "Ramat Gan"
+ },
+ {
+  "id": "forter",
+  "name": "Forter",
+  "url": "https://www.forter.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Fintech",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "freightos",
+  "name": "Freightos",
+  "url": "https://www.freightos.com/about/careers/",
+  "area": "Jerusalem",
+  "size": "Scale-up",
+  "tags": [
+   "Logistics",
+   "SaaS"
+  ],
+  "note": "Jerusalem HQ"
+ },
+ {
+  "id": "ge-healthcare-israel",
+  "name": "GE HealthCare Israel",
+  "url": "https://careers.gehealthcare.com/global/en/search-results?keywords=Israel",
+  "area": "Haifa & North",
+  "size": "Big tech",
+  "tags": [
+   "Health tech",
+   "Software"
+  ],
+  "note": "Haifa, Tirat Carmel"
+ },
+ {
+  "id": "gett",
+  "name": "Gett",
+  "url": "https://gett.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Mobility"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "gong",
+  "name": "Gong",
+  "url": "https://www.gong.io/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "AI",
+   "SaaS"
+  ],
+  "note": "Ramat Gan"
+ },
+ {
+  "id": "google-israel",
+  "name": "Google Israel",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/?location=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Big tech",
+   "AI",
+   "Software"
+  ],
+  "note": "Tel Aviv, Haifa; student researcher roles"
+ },
+ {
+  "id": "guardz",
+  "name": "Guardz",
+  "url": "https://guardz.com/careers/",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "Cyber"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "hailo",
+  "name": "Hailo",
+  "url": "https://hailo.ai/company-overview/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "AI",
+   "Hardware",
+   "Embedded"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "hibob",
+  "name": "Hibob",
+  "url": "https://www.hibob.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "HR tech",
+   "SaaS"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "hometalk",
+  "name": "Hometalk",
+  "url": "https://www.hometalk.com/careers",
+  "area": "Jerusalem",
+  "size": "Startup",
+  "tags": [
+   "Consumer apps",
+   "Web"
+  ],
+  "note": "Jerusalem"
+ },
+ {
+  "id": "hp-israel",
+  "name": "HP Israel",
+  "url": "https://jobs.hp.com/jobs/?location=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Hardware",
+   "Printing",
+   "Software"
+  ],
+  "note": "Ness Ziona, Kiryat Gat"
+ },
+ {
+  "id": "hunters",
+  "name": "Hunters",
+  "url": "https://www.hunters.security/careers",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "Cyber",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "ibm-israel",
+  "name": "IBM Israel",
+  "url": "https://www.ibm.com/careers/search?field_keyword_05[0]=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Big tech",
+   "AI",
+   "Research"
+  ],
+  "note": "Petah Tikva, Haifa"
+ },
+ {
+  "id": "imagry",
+  "name": "Imagry",
+  "url": "https://imagry.co/careers/",
+  "area": "Haifa & North",
+  "size": "Startup",
+  "tags": [
+   "Automotive",
+   "AI"
+  ],
+  "note": "Haifa"
+ },
+ {
+  "id": "innoviz",
+  "name": "Innoviz",
+  "url": "https://innoviz.tech/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Automotive",
+   "Lidar",
+   "Computer vision"
+  ],
+  "note": "Rosh HaAyin"
+ },
+ {
+  "id": "intel-haifa-petah-tikva",
+  "name": "Intel Haifa & Petah Tikva",
+  "url": "https://jobs.intel.com/en/search-jobs/Israel/599/2/294640/31/34.75/50/2",
+  "area": "Haifa & North",
+  "size": "Big tech",
+  "tags": [
+   "Hardware",
+   "Software"
+  ],
+  "note": "Haifa, Petah Tikva"
+ },
+ {
+  "id": "intel-jerusalem",
+  "name": "Intel Jerusalem",
+  "url": "https://intel.wd1.myworkdayjobs.com/External?locations=1e4a4eb3adf101bac8d1fb6ad2d80bf3",
+  "area": "Jerusalem",
+  "size": "Big tech",
+  "tags": [
+   "Hardware",
+   "Embedded",
+   "Software"
+  ],
+  "note": "Filter location Jerusalem"
+ },
+ {
+  "id": "intuit-israel",
+  "name": "Intuit Israel",
+  "url": "https://jobs.intuit.com/search-jobs/Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Fintech",
+   "AI"
+  ],
+  "note": "Petah Tikva"
+ },
+ {
+  "id": "island",
+  "name": "Island",
+  "url": "https://www.island.io/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "Browser"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "israel-aerospace-industries-iai",
+  "name": "Israel Aerospace Industries (IAI)",
+  "url": "https://www.iai.co.il/careers",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Defense",
+   "Aerospace",
+   "Software"
+  ],
+  "note": "Lod, Ashdod (Elta), Beer Yaakov"
+ },
+ {
+  "id": "jerusalem-tech-jobs",
+  "name": "Jerusalem Tech Jobs",
+  "url": "https://www.jerusalemtechjobs.co.il/",
+  "area": "Job board",
+  "size": "Job board",
+  "tags": [
+   "Job board",
+   "Jerusalem"
+  ],
+  "note": "Jerusalem-only tech job board"
+ },
+ {
+  "id": "jfrog",
+  "name": "JFrog",
+  "url": "https://join.jfrog.com/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "DevOps"
+  ],
+  "note": "Netanya, Tel Aviv"
+ },
+ {
+  "id": "kaltura",
+  "name": "Kaltura",
+  "url": "https://corp.kaltura.com/company/careers/",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Video",
+   "SaaS"
+  ],
+  "note": "Ramat Gan"
+ },
+ {
+  "id": "kla-israel",
+  "name": "KLA Israel",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search?locationCountry=084562884af243748dad7c84c304d89a",
+  "area": "Haifa & North",
+  "size": "Big tech",
+  "tags": [
+   "Semiconductors",
+   "Software",
+   "Computer vision"
+  ],
+  "note": "Migdal HaEmek, Yavne"
+ },
+ {
+  "id": "komodor",
+  "name": "Komodor",
+  "url": "https://komodor.com/careers/",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "DevOps",
+   "Kubernetes"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "lemonade",
+  "name": "Lemonade",
+  "url": "https://makers.lemonade.com/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Insurtech",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "lightricks",
+  "name": "Lightricks",
+  "url": "https://www.lightricks.com/careers",
+  "area": "Jerusalem",
+  "size": "Scale-up",
+  "tags": [
+   "AI",
+   "Consumer apps",
+   "Computer vision"
+  ],
+  "note": "Jerusalem HQ"
+ },
+ {
+  "id": "lightrun",
+  "name": "Lightrun",
+  "url": "https://lightrun.com/careers/",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "Developer tools",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "lili",
+  "name": "Lili",
+  "url": "https://lili.co/careers",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "Fintech"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "linkedin-student-software-jobs-israel",
+  "name": "LinkedIn – student software jobs Israel",
+  "url": "https://www.linkedin.com/jobs/search/?keywords=software%20student&location=Israel",
+  "area": "Job board",
+  "size": "Job board",
+  "tags": [
+   "Job board"
+  ],
+  "note": "Can't be scanned automatically — check yourself"
+ },
+ {
+  "id": "lusha",
+  "name": "Lusha",
+  "url": "https://www.lusha.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Data",
+   "SaaS"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "marvell-israel",
+  "name": "Marvell Israel",
+  "url": "https://www.marvell.com/company/careers.html",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Hardware",
+   "Embedded"
+  ],
+  "note": "Petah Tikva, Yokneam"
+ },
+ {
+  "id": "medtronic-israel",
+  "name": "Medtronic Israel",
+  "url": "https://jobs.medtronic.com/jobs/search?location=Israel",
+  "area": "Haifa & North",
+  "size": "Big tech",
+  "tags": [
+   "Health tech",
+   "Embedded"
+  ],
+  "note": "Yokneam"
+ },
+ {
+  "id": "melio",
+  "name": "Melio",
+  "url": "https://meliopayments.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Fintech"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "meta-israel",
+  "name": "Meta Israel",
+  "url": "https://www.metacareers.com/jobs?offices[0]=Tel%20Aviv%2C%20Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Big tech",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "microsoft-israel",
+  "name": "Microsoft Israel",
+  "url": "https://jobs.careers.microsoft.com/global/en/search?lc=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Big tech",
+   "Cloud",
+   "Cyber"
+  ],
+  "note": "Herzliya, Tel Aviv, Haifa"
+ },
+ {
+  "id": "mobileye",
+  "name": "Mobileye",
+  "url": "https://careers.mobileye.com/jobs",
+  "area": "Jerusalem",
+  "size": "Big tech",
+  "tags": [
+   "Automotive",
+   "AI",
+   "Computer vision"
+  ],
+  "note": "Har Hotzvim HQ, many student roles"
+ },
+ {
+  "id": "monday-com",
+  "name": "monday.com",
+  "url": "https://monday.com/careers",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "SaaS",
+   "Productivity"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "moovit",
+  "name": "Moovit",
+  "url": "https://moovit.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Mobility",
+   "Consumer apps"
+  ],
+  "note": "Ness Ziona (Mobileye company)"
+ },
+ {
+  "id": "motorola-solutions-israel",
+  "name": "Motorola Solutions Israel",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Security",
+   "Communications",
+   "Software"
+  ],
+  "note": "Tel Aviv, Airport City"
+ },
+ {
+  "id": "nanit",
+  "name": "Nanit",
+  "url": "https://www.nanit.com/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Computer vision",
+   "Consumer"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "navan-israel",
+  "name": "Navan Israel",
+  "url": "https://navan.com/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Travel tech",
+   "Fintech"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "nayax",
+  "name": "Nayax",
+  "url": "https://www.nayax.com/careers/",
+  "area": "Sharon",
+  "size": "Corporate",
+  "tags": [
+   "Fintech",
+   "IoT"
+  ],
+  "note": "Herzliya"
+ },
+ {
+  "id": "nice",
+  "name": "NICE",
+  "url": "https://www.nice.com/careers/apply",
+  "area": "Sharon",
+  "size": "Big tech",
+  "tags": [
+   "AI",
+   "SaaS"
+  ],
+  "note": "Raanana"
+ },
+ {
+  "id": "nova",
+  "name": "Nova",
+  "url": "https://www.novami.com/careers/",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Semiconductors",
+   "Software"
+  ],
+  "note": "Rehovot"
+ },
+ {
+  "id": "nvidia-israel",
+  "name": "NVIDIA Israel",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?locationHierarchy1=2fcb99c455831013ea52bbe14cf9326c",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Big tech",
+   "AI",
+   "Hardware",
+   "Networking"
+  ],
+  "note": "Yokneam, Tel Aviv, Raanana, Jerusalem"
+ },
+ {
+  "id": "optimove",
+  "name": "Optimove",
+  "url": "https://www.optimove.com/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "MarTech",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "oracle-israel",
+  "name": "Oracle Israel",
+  "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/requisitions?location=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Cloud",
+   "Database"
+  ],
+  "note": "Petah Tikva"
+ },
+ {
+  "id": "orca-security",
+  "name": "Orca Security",
+  "url": "https://orca.security/about/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "Cloud"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "orcam",
+  "name": "OrCam",
+  "url": "https://www.orcam.com/en/careers",
+  "area": "Jerusalem",
+  "size": "Scale-up",
+  "tags": [
+   "AI",
+   "Computer vision",
+   "Hardware"
+  ],
+  "note": "Jerusalem"
+ },
+ {
+  "id": "outbrain",
+  "name": "Outbrain",
+  "url": "https://www.outbrain.com/careers/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "AdTech"
+  ],
+  "note": "Netanya"
+ },
+ {
+  "id": "pagaya",
+  "name": "Pagaya",
+  "url": "https://pagaya.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Fintech",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "palo-alto-networks-israel",
+  "name": "Palo Alto Networks Israel",
+  "url": "https://jobs.paloaltonetworks.com/en/jobs/?search=&country=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Cyber"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "papaya-global",
+  "name": "Papaya Global",
+  "url": "https://www.papayaglobal.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Fintech",
+   "HR tech"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "payoneer",
+  "name": "Payoneer",
+  "url": "https://www.payoneer.com/careers/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Fintech"
+  ],
+  "note": "Petah Tikva"
+ },
+ {
+  "id": "paypal-israel",
+  "name": "PayPal Israel",
+  "url": "https://careers.pypl.com/home/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Fintech"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "pentera",
+  "name": "Pentera",
+  "url": "https://pentera.io/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber"
+  ],
+  "note": "Petah Tikva"
+ },
+ {
+  "id": "philips-israel",
+  "name": "Philips Israel",
+  "url": "https://www.careers.philips.com/global/en/search-results?keywords=Israel",
+  "area": "Haifa & North",
+  "size": "Big tech",
+  "tags": [
+   "Health tech",
+   "Software"
+  ],
+  "note": "Haifa"
+ },
+ {
+  "id": "placer-ai",
+  "name": "Placer.ai",
+  "url": "https://www.placer.ai/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Data",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "playtika",
+  "name": "Playtika",
+  "url": "https://www.playtika.com/careers/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Gaming"
+  ],
+  "note": "Herzliya"
+ },
+ {
+  "id": "port",
+  "name": "Port",
+  "url": "https://www.getport.io/careers",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "Developer tools",
+   "DevOps"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "ptc-israel",
+  "name": "PTC Israel",
+  "url": "https://www.ptc.com/en/about/careers",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "CAD",
+   "IoT",
+   "Software"
+  ],
+  "note": "Herzliya, Haifa; student developers"
+ },
+ {
+  "id": "qodo-codiumai",
+  "name": "Qodo (CodiumAI)",
+  "url": "https://www.qodo.ai/careers/",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "AI",
+   "Developer tools"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "qualcomm-israel",
+  "name": "Qualcomm Israel",
+  "url": "https://careers.qualcomm.com/careers?location=Israel",
+  "area": "Haifa & North",
+  "size": "Big tech",
+  "tags": [
+   "Hardware",
+   "Embedded",
+   "Automotive"
+  ],
+  "note": "Haifa, Jerusalem, Tel Aviv"
+ },
+ {
+  "id": "radware",
+  "name": "Radware",
+  "url": "https://www.radware.com/careers/",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Cyber",
+   "Networking"
+  ],
+  "note": "Tel Aviv; software students"
+ },
+ {
+  "id": "rafael",
+  "name": "Rafael",
+  "url": "https://www.rafael.co.il/careers/",
+  "area": "Haifa & North",
+  "size": "Corporate",
+  "tags": [
+   "Defense",
+   "Embedded",
+   "Software"
+  ],
+  "note": "Haifa area, also central sites; student roles"
+ },
+ {
+  "id": "rapyd",
+  "name": "Rapyd",
+  "url": "https://www.rapyd.net/company/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Fintech"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "red-hat-israel",
+  "name": "Red Hat Israel",
+  "url": "https://www.redhat.com/en/jobs",
+  "area": "Sharon",
+  "size": "Big tech",
+  "tags": [
+   "Open source",
+   "Cloud",
+   "Linux"
+  ],
+  "note": "Raanana; interns"
+ },
+ {
+  "id": "redis-israel",
+  "name": "Redis Israel",
+  "url": "https://redis.io/company/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Database",
+   "Open source"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "riskified",
+  "name": "Riskified",
+  "url": "https://www.riskified.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Fintech",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "salesforce-israel",
+  "name": "Salesforce Israel",
+  "url": "https://careers.salesforce.com/en/jobs/?country=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "SaaS",
+   "Big tech"
+  ],
+  "note": "Tel Aviv; student worker program"
+ },
+ {
+  "id": "sap-labs-israel",
+  "name": "SAP Labs Israel",
+  "url": "https://jobs.sap.com/search/?locationsearch=Israel",
+  "area": "Sharon",
+  "size": "Big tech",
+  "tags": [
+   "SaaS",
+   "Big tech"
+  ],
+  "note": "Raanana; many student roles"
+ },
+ {
+  "id": "sapiens",
+  "name": "Sapiens",
+  "url": "https://sapiens.com/careers/",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Insurtech",
+   "Software"
+  ],
+  "note": "Holon"
+ },
+ {
+  "id": "secret-tel-aviv-jobs",
+  "name": "Secret Tel Aviv jobs",
+  "url": "https://jobs.secrettelaviv.com/",
+  "area": "Job board",
+  "size": "Job board",
+  "tags": [
+   "Job board",
+   "English"
+  ],
+  "note": "English-language jobs"
+ },
+ {
+  "id": "sentinelone-israel",
+  "name": "SentinelOne Israel",
+  "url": "https://www.sentinelone.com/jobs/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Cyber",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "sentra",
+  "name": "Sentra",
+  "url": "https://www.sentra.io/careers",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "Cyber",
+   "Data"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "siemens-eda-israel",
+  "name": "Siemens EDA Israel",
+  "url": "https://jobs.siemens.com/careers?location=Israel",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "EDA",
+   "Software"
+  ],
+  "note": "Tel Aviv; software student roles"
+ },
+ {
+  "id": "sight-diagnostics",
+  "name": "Sight Diagnostics",
+  "url": "https://www.sightdx.com/careers",
+  "area": "Jerusalem",
+  "size": "Scale-up",
+  "tags": [
+   "Health tech",
+   "AI",
+   "Computer vision"
+  ],
+  "note": "Jerusalem"
+ },
+ {
+  "id": "silverfort",
+  "name": "Silverfort",
+  "url": "https://www.silverfort.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "Identity"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "similarweb",
+  "name": "Similarweb",
+  "url": "https://www.similarweb.com/corp/careers/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Data",
+   "SaaS"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "snyk-israel",
+  "name": "Snyk Israel",
+  "url": "https://snyk.io/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "DevOps"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "solaredge",
+  "name": "SolarEdge",
+  "url": "https://www.solaredge.com/en/careers",
+  "area": "Sharon",
+  "size": "Corporate",
+  "tags": [
+   "Energy",
+   "Embedded"
+  ],
+  "note": "Herzliya"
+ },
+ {
+  "id": "spot-by-netapp",
+  "name": "Spot by NetApp",
+  "url": "https://www.netapp.com/careers/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Cloud",
+   "DevOps"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "synamedia",
+  "name": "Synamedia",
+  "url": "https://www.synamedia.com/careers/",
+  "area": "Jerusalem",
+  "size": "Corporate",
+  "tags": [
+   "Video",
+   "Software"
+  ],
+  "note": "Jerusalem site"
+ },
+ {
+  "id": "tabnine",
+  "name": "Tabnine",
+  "url": "https://www.tabnine.com/careers",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "AI",
+   "Developer tools"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "taboola",
+  "name": "Taboola",
+  "url": "https://www.taboola.com/careers/jobs",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "AdTech",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "teramount",
+  "name": "Teramount",
+  "url": "https://www.teramount.com/careers",
+  "area": "Jerusalem",
+  "size": "Startup",
+  "tags": [
+   "Hardware",
+   "Photonics"
+  ],
+  "note": "Jerusalem"
+ },
+ {
+  "id": "thales-israel-imperva",
+  "name": "Thales Israel / Imperva",
+  "url": "https://www.imperva.com/company/careers/",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "Cyber",
+   "Software"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "tipalti",
+  "name": "Tipalti",
+  "url": "https://tipalti.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Fintech"
+  ],
+  "note": "Herzliya"
+ },
+ {
+  "id": "tower-semiconductor",
+  "name": "Tower Semiconductor",
+  "url": "https://towersemi.com/careers/",
+  "area": "Haifa & North",
+  "size": "Corporate",
+  "tags": [
+   "Semiconductors"
+  ],
+  "note": "Migdal HaEmek"
+ },
+ {
+  "id": "transmit-security",
+  "name": "Transmit Security",
+  "url": "https://transmitsecurity.com/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "Identity"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "unity-israel",
+  "name": "Unity Israel",
+  "url": "https://careers.unity.com/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Gaming",
+   "AdTech"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "valens",
+  "name": "Valens",
+  "url": "https://www.valens.com/careers/",
+  "area": "Sharon",
+  "size": "Corporate",
+  "tags": [
+   "Hardware",
+   "Automotive"
+  ],
+  "note": "Hod Hasharon"
+ },
+ {
+  "id": "varonis",
+  "name": "Varonis",
+  "url": "https://careers.varonis.com/",
+  "area": "Sharon",
+  "size": "Corporate",
+  "tags": [
+   "Cyber",
+   "Data"
+  ],
+  "note": "Herzliya"
+ },
+ {
+  "id": "vayyar",
+  "name": "Vayyar",
+  "url": "https://vayyar.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Hardware",
+   "Sensors"
+  ],
+  "note": "Yehud"
+ },
+ {
+  "id": "verint",
+  "name": "Verint",
+  "url": "https://www.verint.com/careers/",
+  "area": "Gush Dan",
+  "size": "Corporate",
+  "tags": [
+   "AI",
+   "SaaS"
+  ],
+  "note": "Herzliya"
+ },
+ {
+  "id": "via",
+  "name": "Via",
+  "url": "https://ridewithvia.com/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Mobility"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "walkme-sap",
+  "name": "Walkme (SAP)",
+  "url": "https://www.walkme.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "SaaS"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "wix",
+  "name": "Wix",
+  "url": "https://careers.wix.com/",
+  "area": "Gush Dan",
+  "size": "Big tech",
+  "tags": [
+   "Web",
+   "SaaS"
+  ],
+  "note": "Tel Aviv, Beer Sheva"
+ },
+ {
+  "id": "wiz",
+  "name": "Wiz",
+  "url": "https://www.wiz.io/careers",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber",
+   "Cloud"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "wsc-sports",
+  "name": "WSC Sports",
+  "url": "https://wsc-sports.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "AI",
+   "Video",
+   "Sports"
+  ],
+  "note": "Givatayim"
+ },
+ {
+  "id": "xm-cyber",
+  "name": "XM Cyber",
+  "url": "https://xmcyber.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "Cyber"
+  ],
+  "note": "Herzliya"
+ },
+ {
+  "id": "yotpo",
+  "name": "Yotpo",
+  "url": "https://www.yotpo.com/careers/",
+  "area": "Gush Dan",
+  "size": "Scale-up",
+  "tags": [
+   "E-commerce",
+   "SaaS"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "zencity",
+  "name": "Zencity",
+  "url": "https://zencity.io/careers/",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "GovTech",
+   "AI"
+  ],
+  "note": "Tel Aviv"
+ },
+ {
+  "id": "zero-networks",
+  "name": "Zero Networks",
+  "url": "https://zeronetworks.com/careers",
+  "area": "Gush Dan",
+  "size": "Startup",
+  "tags": [
+   "Cyber"
+  ],
+  "note": "Tel Aviv"
+ }
+]
