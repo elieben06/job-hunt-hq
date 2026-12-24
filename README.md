@@ -44,3 +44,7 @@ Outside a Claude artifact the page renders, but shows that it can't reach its da
 
 - The company list targets Israel (Jerusalem, Gush Dan, Sharon, Haifa…). Edit `data/companies.json` or add companies in the app for other regions.
 - Some careers pages load their jobs with scripts and can't be read by the scan; those are marked "Check manually".
+
+## License
+
+[MIT](LICENSE)
